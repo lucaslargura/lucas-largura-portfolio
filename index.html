@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lucas Largura | Portfólio</title>
+
+    <!-- Fonte -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Fundo -->
+    <div class="background"></div>
+
+    <!-- Card -->
+    <div class="card">
+
+        <!-- FOTO -->
+        <img src="foto.jpg" alt="Lucas Largura" class="foto">
+
+        <h1>Lucas Largura</h1>
+        <p class="subtitle">Estudante • Futuro Desenvolvedor</p>
+
+        <p class="about">
+            Construindo meu caminho na programação com foco em HTML, CSS e tecnologias web modernas.
+        </p>
+
+        <button onclick="mostrarContato()">Falar comigo</button>
+
+        <div id="contato">
+            <a href="https://www.instagram.com/lucaslargura_/" target="_blank">Instagram</a>
+            <a href="https://www.linkedin.com/in/lucas-largura-aa65893a4/" target="_blank">LinkedIn</a>
+        </div>
+
+        <!-- SKILLS -->
+        <section class="skills">
+            <h2>Skills</h2>
+            <p>HTML • CSS • Lógica de Programação • Git (iniciante)</p>
+        </section>
+
+        <!-- PROJETOS -->
+        <section class="projects">
+            <h2>Projetos</h2>
+
+            <div class="project">
+                <h3>Portfólio Pessoal</h3>
+                <p>
+                    Meu primeiro site pessoal, criado com HTML e CSS, focado em design moderno e responsivo.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Página de Perfil</h3>
+                <p>
+                    Página simples com foto, links sociais e layout profissional.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Projeto em andamento</h3>
+                <p>
+                    Estudando JavaScript para tornar meus projetos interativos.
+                </p>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        function mostrarContato() {
+            document.getElementById("contato").classList.toggle("mostrar");
+        }
+    </script>
+
+</body>
+</html>
